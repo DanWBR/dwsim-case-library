@@ -19,5 +19,6 @@ Distillation, absorption, extraction, flash, and membranes.
 | [Freeze drying of a 5 % mannitol solution in vials](freeze-drying-mannitol-solution-vials) | community | 10.3.0+ | Daniel Medeiros |
 | [Freeze drying of a 5 % sucrose solution in vials](freeze-drying-sucrose-solution-vials) | community | 10.3.0+ | Daniel Medeiros |
 | [Vacuum contact drying of an ibuprofen cake wet with n-heptane](ibuprofen-cake-vacuum-contact-drying) | community | 10.3.0+ | Daniel Medeiros |
+| [Reservoir oil from a PVT report to a two-stage separation: PVT Analysis splits the C7+, simulates and fits the experiments of the report, and a separator test repeated with unit operations gives 133.5 Sm3/Sm3, 2.4 % from the laboratory](reservoir-oil-pvt-two-stage-separation) | community | 10.3.0 | Daniel Wagner Oliveira de Medeiros |
 
 Add a case with the [case template](../../templates/CASE_TEMPLATE.md). See [CONTRIBUTING.md](../../CONTRIBUTING.md). Verified cases are listed first.

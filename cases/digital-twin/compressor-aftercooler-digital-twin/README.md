@@ -2,13 +2,13 @@
 
 **Category:** digital-twin
 **Status:** community
-**DWSIM version:** 10.4.0
+**DWSIM version:** 11.0
 **DWSIM edition:** Patreon Edition (Digital Twin, Operator Training)
 **Language:** English
 **Contributor:** Daniel Medeiros (built with the DWSIM automation API)
 
 > **Requirement.** The twin belongs to the Digital Twin extension of DWSIM Patreon level 3, in the Classic
-> edition and in the cross-platform edition on Windows, Linux and macOS, 10.4.0 or later. The course that goes
+> edition and in the cross-platform edition on Windows, Linux and macOS, 11.0 or later. The course that goes
 > with this case is at [dwsim.org/tutorials](https://dwsim.org/tutorials), section Digital Twin.
 
 ## Summary

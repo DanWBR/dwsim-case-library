@@ -11,5 +11,9 @@ Reactors, kinetics, equilibrium, and conversion.
 | [Ibuprofen by the BHC three-step route, with crystallization from n-heptane](ibuprofen-bhc-three-step-synthesis) | community | 10.3.0+ | Daniel Medeiros |
 | [Paracetamol by acetylation of 4-aminophenol, with evaporative crystallization from ethanol](paracetamol-acetylation-evaporative-crystallization) | community | 10.3.0+ | Daniel Medeiros |
 | [Aspirin by acetylation of salicylic acid, with cooling crystallization and recovery of the acetic acid](aspirin-acetylation-cooling-crystallization-acetic-acid-recovery) | community | 10.3.0+ | Daniel Medeiros |
+| [Sulfur-burning double contact sulfuric acid plant (3+1): burner, four converter beds, drying and absorption towers on one acid circuit](sulfur-burning-double-contact-sulfuric-acid-plant) | community | 11.0+ | Daniel Medeiros |
+| [Green ethylene plant, 200 kt/y from hydrous ethanol: four adiabatic dehydration beds, quench, compression, caustic wash, drying and C2 splitter](green-ethylene-from-hydrous-ethanol-plant) | community | 11.0+ | Daniel Medeiros |
+| [Urea plant of 2000 t/d on the CO2 stripping loop: pool condenser, reactor, HP stripper and scrubber, LP recirculation, vacuum evaporation, prilling and condensate desorber](urea-co2-stripping-plant) | community | 11.0+ | Daniel Medeiros |
+| [Phosphoric acid plant of 1000 t/d P2O5 on the dihydrate process with Tapira-type concentrate: digester with vacuum flash cooler, phosphogypsum filter, vacuum concentration to 54 % and fluorine recovery](phosphoric-acid-dihydrate-plant) | community | 11.0+ | Daniel Medeiros |
 
 Add a case with the [case template](../../templates/CASE_TEMPLATE.md). See [CONTRIBUTING.md](../../CONTRIBUTING.md). Verified cases are listed first.

@@ -486,6 +486,126 @@
       ]
     },
     {
+      "assembly": "DWSIM.UnitOperations.SulfuricAcid",
+      "name": "Sulfuric acid unit operations",
+      "types": [
+        "DWSIM.UnitOperations.SulfuricAcid.ConverterBedUnitOperation",
+        "DWSIM.UnitOperations.SulfuricAcid.StrongAcidTowerUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.Soybean",
+      "name": "Soybean unit operations",
+      "types": [
+        "DWSIM.UnitOperations.Soybean.BleacherUnitOperation",
+        "DWSIM.UnitOperations.Soybean.DegummerUnitOperation",
+        "DWSIM.UnitOperations.Soybean.DeodorizerUnitOperation",
+        "DWSIM.UnitOperations.Soybean.DesolventizerToasterUnitOperation",
+        "DWSIM.UnitOperations.Soybean.DryerCoolerUnitOperation",
+        "DWSIM.UnitOperations.Soybean.NeutralizerUnitOperation",
+        "DWSIM.UnitOperations.Soybean.PercolationExtractorUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.CornEthanol",
+      "name": "Corn ethanol unit operations",
+      "types": [
+        "DWSIM.UnitOperations.CornEthanol.DdgDryerUnitOperation",
+        "DWSIM.UnitOperations.CornEthanol.SsfFermenterUnitOperation",
+        "DWSIM.UnitOperations.CornEthanol.StarchLiquefactionUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.GreenEthylene",
+      "name": "Green ethylene unit operations",
+      "types": [
+        "DWSIM.UnitOperations.GreenEthylene.CausticWashTowerUnitOperation",
+        "DWSIM.UnitOperations.GreenEthylene.EthanolDehydrationReactorUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.OrangeJuice",
+      "name": "Orange juice unit operations",
+      "types": [
+        "DWSIM.UnitOperations.OrangeJuice.EssenceRecoveryUnitOperation",
+        "DWSIM.UnitOperations.OrangeJuice.PeelOilRecoveryUnitOperation",
+        "DWSIM.UnitOperations.OrangeJuice.TasteEvaporatorUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.Fertilizers",
+      "name": "Fertilizer unit operations",
+      "types": [
+        "DWSIM.UnitOperations.Fertilizers.PhosphogypsumFilterUnitOperation",
+        "DWSIM.UnitOperations.Fertilizers.PhosphoricAcidDigesterUnitOperation",
+        "DWSIM.UnitOperations.Fertilizers.PrillTowerUnitOperation",
+        "DWSIM.UnitOperations.Fertilizers.UreaReactorUnitOperation",
+        "DWSIM.UnitOperations.Fertilizers.UreaStripperUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.Cement",
+      "name": "Cement unit operations",
+      "types": [
+        "DWSIM.UnitOperations.Cement.CalcinerUnitOperation",
+        "DWSIM.UnitOperations.Cement.CyclonePreheaterUnitOperation",
+        "DWSIM.UnitOperations.Cement.GrateCoolerUnitOperation",
+        "DWSIM.UnitOperations.Cement.RotaryKilnUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.Wastewater",
+      "name": "Wastewater unit operations",
+      "types": [
+        "DWSIM.UnitOperations.Wastewater.ActivatedSludgeUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.ChemicalDosingUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.ChlorineContactUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.EqualizationTankUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.FlotationUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.InfluentCharacterizationUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.NeutralizationUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.OilWaterSeparatorUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.PrimaryClarifierUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.SecondaryClarifierUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.SludgeDewateringUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.SludgeDigesterUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.SludgeThickenerUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.StabilizationPondUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.TertiaryFilterUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.TricklingFilterUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.UasbReactorUnitOperation",
+        "DWSIM.UnitOperations.Wastewater.UvDisinfectionUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.UnitOperations.ChlorAlkali",
+      "name": "Chlor-alkali unit operations",
+      "types": [
+        "DWSIM.UnitOperations.ChlorAlkali.MembraneElectrolyzerUnitOperation"
+      ]
+    },
+    {
+      "assembly": "DWSIM.Extensions.PropertyPackages.VegetableOils",
+      "name": "Vegetable Oils property package",
+      "types": [
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.FattyAcids",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.OilCompounds",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.OilParameters",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.OilRole",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyPart",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyParts",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamAnalysis",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamComposer",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamKind",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamPresets",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamProperties",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamReport",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.SoyStreamSpec",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.VegetableOilsFlash",
+        "DWSIM.Extensions.PropertyPackages.VegetableOils.VegetableOilsPropertyPackage"
+      ]
+    },
+    {
       "assembly": "DWSIM.Extensions.PropertyPackages.Asphaltenes",
       "name": "Asphaltenes property package",
       "types": [
@@ -559,11 +679,16 @@
       "assembly": "DWSIM.Extensions.PropertyPackages.Electrolytes",
       "name": "Electrolyte property packages",
       "types": [
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.ChlorAlkali.BrineModel",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.CustomParameterRows",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.ChlorAlkaliFlash",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.ElectrolyteFlash",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.HClFlash",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.HenryConstants",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.PhosphoricAcidFlash",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.SWFlash",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.SulfuricAcidFlash",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Equilibrium.UreaFlash",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.FittingData.FittingSample",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.FittingData.FittingSampleRow",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.FittingData.FittingSamples",
@@ -573,16 +698,36 @@
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Glycol.GlycolPropertyPackage",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.HCl.PitzerHCl",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.HCl.PitzerHCl\u002BHClHydrate",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PhosphoricAcid.PhosphoricAcidModel",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ChlorAlkaliPropertyPackage",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ENRTLParameterEditor",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ElectrolyteNRTLParameterExtensions",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ElectrolyteNRTLPropertyPackage",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ExUNIQUACParameterEditor",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ExUNIQUACParameterExtensions",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ExtendedUNIQUACPropertyPackage",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.Forms.FormENRTLEditor",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.Forms.FormExUNIQUACEditor",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.Forms.FormHClEditor",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.HClPropertyPackage",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.PhosphoricAcidPropertyPackage",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ReactiveKDerivatives",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.ReactiveKDerivatives\u002BKvalueMethod",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.SourWaterPropertyPackage",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.SulfuricAcidPropertyPackage",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.UreaPropertyPackageBase",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.UreaRecirculationPropertyPackage",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.PropertyPackages.UreaSynthesisPropertyPackage",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.SulfuricAcid.SippolaPitzer",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.SulfuricAcid.SulfuricAcidDensity",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.SulfuricAcid.SulfuricAcidModel",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.IUreaLiquidModel",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.SrkVapor",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.UreaApparent",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.UreaData",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.UreaLiquidState",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.UreaRecirculationModel",
+        "DWSIM.Extensions.PropertyPackages.Electrolytes.Urea.UreaSynthesisModel",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Viscosity.JonesDoleViscosity",
         "DWSIM.Extensions.PropertyPackages.Electrolytes.Viscosity.RiedelThermalConductivity",
         "DWSIM.Thermodynamics.PropertyPackages.BaseElectrolytePropertyPackage",

@@ -39,6 +39,7 @@ O objetivo é simples: encurtar a curva de aprendizado de novos usuários e most
 | Escoamento de fluidos e tubulação | [`cases/fluid-flow-and-piping`](cases/fluid-flow-and-piping) | redes de tubulação, hidráulica, alívio |
 | Integração energética e utilidades | [`cases/heat-integration-utilities`](cases/heat-integration-utilities) | redes de trocadores, fornos, chillers, vapor |
 | Treinamento de operadores | [`cases/operator-training`](cases/operator-training) | plantas dinâmicas com alarmes, intertravamentos, telas de operador e cenários pontuados para o Simulador de Treinamento de Operadores |
+| Gêmeo digital | [`cases/digital-twin`](cases/digital-twin) | modelos dinâmicos que seguem uma planta por dados ao vivo ou gravados, com resíduos e saúde dos equipamentos |
 | Outros processos | [`cases/other`](cases/other) | qualquer coisa que não se encaixe acima |
 
 Cada caso é uma pasta com um `README.md` construído a partir do [modelo de caso](templates/CASE_TEMPLATE.md), mais os arquivos que ele precisar.
@@ -64,6 +65,7 @@ Cada caso é uma pasta com um `README.md` construído a partir do [modelo de cas
 | [Separador gás-líquido: a planta do curso de OTS](cases/operator-training/gas-liquid-separator-ots) | operator-training | malhas de pressão e nível; válvula de alimentação falha aberta em 01:00, H em 02:40, HH em 03:20, trip em 03:25; exercício pontuado, intertravamento e duas telas de operador |
 | [Trem de separação em dois estágios com pacote de cenários](cases/operator-training/two-stage-separation-ots) | operator-training | separadores de 30 bar e 8 bar, controlador de nível lendo um transmissor; sete cenários incl. blow-by de gás, com os tempos de alarme medidos; dois relatórios de exemplo |
 | [Resfriador de descarga de compressor com vaso de knock-out e pacote de cenários](cases/operator-training/compressor-aftercooler-ots) | operator-training | malha de temperatura no duty de resfriamento; falta de água de resfriamento, transmissores congelado e com deriva, válvula de nível travada, falha de ar; passo de 2 s |
+| [Gêmeo digital do resfriador de descarga de compressor com o registro da planta dentro do arquivo](cases/digital-twin/compressor-aftercooler-digital-twin) | digital-twin | duas horas de dados da planta guardadas no arquivo e reproduzidas a 10x; o gêmeo encontra uma perda oculta de 30 % do duty de resfriamento e acompanha um degrau de 20 % na vazão de gás |
 | [Bomba de água de resfriamento com inversor de frequência](cases/fluid-flow-and-piping/pump-variable-frequency-drive) | fluid-flow-and-piping | curvas medidas a 1450 e 1750 rpm, lidas e interpoladas a 1600 rpm: 62,8 m, 69,7 % |
 | [Bomba dosadora sob controle de vazão (dinâmico)](cases/fluid-flow-and-piping/dosing-pump-flow-control-dynamics) | fluid-flow-and-piping | bomba de deslocamento positivo em malha de vazão: degrau de 1,894 para 2,6 kg/s, 240 para 329,4 rpm |
 | [Anel de combate a incêndio de uma planta de GLP](cases/fluid-flow-and-piping/fire-water-ring-network) | fluid-flow-and-piping | rede de tubulação: anel de 6" e 4", as quatro condições da NBR 15186 e um incêndio aberto por eventos em dinâmica |

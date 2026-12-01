@@ -39,6 +39,7 @@ The goal is simple: shorten the learning curve for new users and show what DWSIM
 | Fluid flow and piping | [`cases/fluid-flow-and-piping`](cases/fluid-flow-and-piping) | pipe networks, hydraulics, relief |
 | Heat integration and utilities | [`cases/heat-integration-utilities`](cases/heat-integration-utilities) | exchanger networks, fired heaters, chillers, steam |
 | Operator training | [`cases/operator-training`](cases/operator-training) | dynamic plants with alarms, interlocks, operator screens and scored scenarios for the Operator Training Simulator |
+| Digital twin | [`cases/digital-twin`](cases/digital-twin) | dynamic models that follow a plant through live or recorded data, with residuals and equipment health |
 | Other processes | [`cases/other`](cases/other) | anything that does not fit above |
 
 Each case is a folder with a `README.md` built from the [case template](templates/CASE_TEMPLATE.md), plus any files it needs.
@@ -69,6 +70,7 @@ Each case is a folder with a `README.md` built from the [case template](template
 | [Gas-liquid separator: the training plant of the OTS course](cases/operator-training/gas-liquid-separator-ots) | operator-training | pressure and level loops; feed valve fails open at 01:00, H at 02:40, HH at 03:20, trip at 03:25; scored exercise, interlock and two operator screens |
 | [Two-stage separation train with a scenario pack](cases/operator-training/two-stage-separation-ots) | operator-training | HP 30 bar and LP 8 bar separators, level controller on a transmitter; seven scenarios incl. gas blow-by, with the alarm times measured; two example reports |
 | [Compressor aftercooler and knock-out drum with a scenario pack](cases/operator-training/compressor-aftercooler-ots) | operator-training | temperature loop on the cooling duty; cooling water shortfall, frozen and drifting transmitters, stuck level valve, air failure; 2 s step |
+| [Compressor aftercooler digital twin with an embedded plant log](cases/digital-twin/compressor-aftercooler-digital-twin) | digital-twin | two hours of plant data stored inside the file and replayed at 10x; the twin finds a hidden 30 % loss of cooling duty and follows a 20 % gas rate step |
 | [Cooling water pump on a variable-frequency drive](cases/fluid-flow-and-piping/pump-variable-frequency-drive) | fluid-flow-and-piping | curves measured at 1450 and 1750 rpm, read and blended at 1600 rpm: 62.8 m, 69.7 % |
 | [Metering pump under flow control (dynamic)](cases/fluid-flow-and-piping/dosing-pump-flow-control-dynamics) | fluid-flow-and-piping | positive displacement pump on a flow loop: setpoint step 1.894 -> 2.6 kg/s, 240 -> 329.4 rpm |
 | [Fire water ring of an LPG bulk plant](cases/fluid-flow-and-piping/fire-water-ring-network) | fluid-flow-and-piping | pipe network: 6 in and 4 in ring, four NBR 15186 conditions, and a fire opened by events in dynamics |

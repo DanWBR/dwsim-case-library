@@ -61,12 +61,12 @@ Schedules: `schedule1` (plain) and `schedule2 (more gas)`, which raises the FIC-
 | # | Scenario | Speed | Fault | Objectives |
 |---|---|---|---|---|
 | 1 | Reading the plant | 5x | none | Keep TI-101 in 35 to 60 °C and the level in 0.5 to 1.25 m; change the TIC-101 set point |
-| 2 | Cooling water shortfall | 5x | E-101 loses 40 % of its capacity over 10 min from 01:00; H alarm at 06:38 | No HH temperature; temperature in range 80 %; reduce the FIC-101 set point |
+| 2 | Cooling water shortfall | 5x | E-101 loses 40 % of its capacity over 10 min from 01:00; H alarm at 06:36 | No HH temperature; temperature in range 80 %; reduce the FIC-101 set point |
 | 3 | Frozen temperature transmitter | 5x | TT-101 frozen at 01:00, more gas at 01:30: TIC-101 keeps the cooling where it was; H alarm at 02:02, no HH | No HH; TIC-101 to manual within 15 min; temperature in range 70 % |
-| 4 | LV-101 sticks | 10x | LV-101 stuck at 01:00, more gas at 01:30; the level climbs about 0.85 cm/min, H at 29:20, HH at about 47 min | No overfill trip; no HH level; LIC-101 to manual; reduce the gas |
-| 5 | Drifting temperature transmitter | 5x | TT-101 drifts high from 02:00: TIC-101 over-cools | No LL temperature; TIC-101 to manual; temperature in range 80 % |
+| 4 | LV-101 sticks | 10x | LV-101 stuck at 01:00, more gas at 01:30; the level climbs about 0.9 cm/min, H at 27:14, HH at 43:32 and the overfill trip at 43:38 | No overfill trip; no HH level; LIC-101 to manual; reduce the gas |
+| 5 | Drifting temperature transmitter | 5x | TT-101 drifts high from 02:00: TIC-101 over-cools; L at 07:44, LL at 10:32 | No LL temperature; TIC-101 to manual; temperature in range 80 % |
 | 6 | Instrument air failure | 5x | All valves to fail position at 03:00 | Acknowledge; no HH temperature or pressure |
-| 7 | PV-101 fails closed (real time) | 1x | PV-101 closes at 02:00 over 4 min; H at 04:02, HH at 04:54, trip at 05:00 | No HH pressure; no trip; cut the gas within 5 min |
+| 7 | PV-101 fails closed (real time) | 1x | PV-101 closes at 02:00 over 4 min; H at 04:00, HH at 04:54, trip at 05:00 | No HH pressure; no trip; cut the gas within 5 min |
 
 ## Thermodynamics
 
@@ -79,8 +79,12 @@ Schedules: `schedule1` (plain) and `schedule2 (more gas)`, which raises the FIC-
 - The cooler is a **Cooler block with a gas holdup** driven by a duty, and the duty is what TIC-101 manipulates.
   A shell-and-tube model with a liquid cooling-water side was tried first and abandoned: a liquid-only holdup
   fails the volume flash ("root not bracketed") and the loop oscillated wildly.
-- In dynamic mode a Cooler or Heater **adds** its duty to the holdup enthalpy, so cooling is a negative duty; the
-  "Utility loss" fault caps the driving controller's output limit rather than zeroing the duty.
+- The Cooler removes the duty it is given, so the cooling duty of E-101 is positive (475 kW at design), and
+  TIC-101 is reverse acting with an output from 0 to 856 kW. The first version of this file stored the duty as a
+  negative number, from a time when a Cooler in dynamic mode added its duty to the holdup. When the current Cooler
+  ran that file, it heated the gas, and the outlet temperature ran away within minutes. The duty, the stored state
+  `a` and TIC-101 were corrected on 30 November 2026. The "Utility loss" fault caps the driving controller's output
+  limit instead of zeroing the duty.
 - Water was removed from the gas: a second liquid phase in the drum broke the level calculation.
 - The feed header is at 10 bar so that "PV-101 fails closed" reaches the HH pressure within the exercise; the
   first version at a lower header settled below the alarm.
@@ -90,10 +94,12 @@ Schedules: `schedule1` (plain) and `schedule2 (more gas)`, which raises the FIC-
 
 ## Results
 
-Alarm times measured headlessly with nobody at the panel: scenario 2 temperature H at 06:38; scenario 3 H at
-02:02 with no HH (the frozen transmitter holds the duty where it was, and the extra gas only pushes the true
-temperature past H); scenario 4 level H at 29:20 and HH near 47 min (a slow exercise, hence 10x); scenario 7
-pressure H at 04:02, HH at 04:54, trip at 05:00.
+Alarm times measured headlessly with nobody at the panel, after the correction of the duty sign on 30 November
+2026: scenario 2 temperature H at 06:36; scenario 3 H at 02:02 with no HH (the frozen transmitter holds the duty
+where it was, and the extra gas only pushes the true temperature past H); scenario 4 level H at 27:14, HH at 43:32
+and the overfill trip at 43:38 (a slow exercise, hence 10x); scenario 5 temperature L at 07:44 and LL at 10:32;
+scenario 7 pressure H at 04:00, HH at 04:54, trip at 05:00. Scenario 1 holds 45 °C, 7 bar and the level near
+1.0 m for the whole hour.
 
 ## Files
 

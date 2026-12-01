@@ -83,6 +83,17 @@
    "preview": "cases/crude-distillation/straight-run-distillate-secondary-specs/straight-run-distillate-secondary-specs.png"
   },
   {
+   "path": "cases/digital-twin/compressor-aftercooler-digital-twin/compressor-aftercooler-digital-twin.dwxmz",
+   "preview": "cases/digital-twin/compressor-aftercooler-digital-twin/compressor-aftercooler-digital-twin.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Operator Training",
+     "assembly": "DWSIM.Extensions.OperatorTraining"
+    }
+   ]
+  },
+  {
    "path": "cases/electrolytes-and-aqueous/multi-effect-distillation-seawater-desalination/multi-effect-distillation-seawater-desalination.dwxmz",
    "preview": "cases/electrolytes-and-aqueous/multi-effect-distillation-seawater-desalination/multi-effect-distillation-seawater-desalination.png"
   },

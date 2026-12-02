@@ -40,13 +40,14 @@ The goal is simple: shorten the learning curve for new users and show what DWSIM
 | Heat integration and utilities | [`cases/heat-integration-utilities`](cases/heat-integration-utilities) | exchanger networks, fired heaters, chillers, steam |
 | Operator training | [`cases/operator-training`](cases/operator-training) | dynamic plants with alarms, interlocks, operator screens and scored scenarios for the Operator Training Simulator |
 | Digital twin | [`cases/digital-twin`](cases/digital-twin) | dynamic models that follow a plant through live or recorded data, with residuals and equipment health |
+| Process safety | [`cases/process-safety`](cases/process-safety) | finished HAZOP and PHA studies saved with their flowsheets |
 | Other processes | [`cases/other`](cases/other) | anything that does not fit above |
 
 Each case is a folder with a `README.md` built from the [case template](templates/CASE_TEMPLATE.md), plus any files it needs.
 
 ### Published cases
 
-The library has 92 cases, listed here by category.
+The library has 94 cases, listed here by category.
 
 | Case | Category | Highlights |
 |---|---|---|
@@ -135,6 +136,8 @@ The library has 92 cases, listed here by category.
 | [Gas-liquid separator: the training plant of the OTS course](cases/operator-training/gas-liquid-separator-ots) | operator-training | pressure and level loops; feed valve fails open at 01:00, H at 02:40, HH at 03:20, trip at 03:25; scored exercise, interlock and two operator screens |
 | [Two-stage separation train with a scenario pack](cases/operator-training/two-stage-separation-ots) | operator-training | HP 30 bar and LP 8 bar separators, level controller on a transmitter; seven scenarios incl. gas blow-by, with the alarm times measured; two example reports |
 | [Compressor aftercooler digital twin with an embedded plant log](cases/digital-twin/compressor-aftercooler-digital-twin) | digital-twin | two hours of plant data stored inside the file and replayed at 10x; the twin finds a hidden 30 % loss of cooling duty and follows a 20 % gas rate step |
+| [HAZOP of a two-stage separation train](cases/process-safety/hazop-two-stage-separation) | process-safety | IEC 61882 study in English and Portuguese: 3 nodes, 57 causes quantified on the model and in time, 8 ranked causes and 8 actions, with the report in PDF and Excel |
+| [Preliminary hazard analysis (PHA) of a two-stage separation train](cases/process-safety/pha-two-stage-separation) | process-safety | 28 accident hypotheses from the leaks and their effects, ranked by the team (moderate 21 -> 1), with hazardous areas, building siting, fire water and escape routes |
 | [Bleached eucalyptus kraft mill](cases/other/bleached-eucalyptus-kraft-mill) | other | about 1460 ADt/d: digester to kappa 17.8, oxygen delignification, two chlorine dioxide stages, seven-effect evaporator, recovery boiler, causticizing and lime kiln, with five recycles |
 | [Dry-process cement clinker plant](cases/other/dry-process-cement-clinker-plant) | other | 5000 t/d: five-stage cyclone preheater with precalciner, rotary kiln and grate cooler firing petroleum coke, with the filter dust returned to the kiln feed |
 | [Gibbsitic bauxite alumina refinery](cases/other/gibbsitic-bauxite-alumina-refinery) | other | about 0.95 Mt/y of smelter-grade alumina from a bauxite of western Pará: low-temperature digestion at 145 °C, red mud washing, precipitation, calcination and the liquor loop |

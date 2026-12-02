@@ -523,6 +523,28 @@
    "preview": "cases/other/uht-milk-direct-steam-injection/uht-milk-direct-steam-injection.png"
   },
   {
+   "path": "cases/process-safety/hazop-two-stage-separation/hazop-two-stage-separation.dwxmz",
+   "preview": "cases/process-safety/hazop-two-stage-separation/hazop-two-stage-separation.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Operator Training",
+     "assembly": "DWSIM.Extensions.OperatorTraining"
+    }
+   ]
+  },
+  {
+   "path": "cases/process-safety/pha-two-stage-separation/pha-two-stage-separation.dwxmz",
+   "preview": "cases/process-safety/pha-two-stage-separation/pha-two-stage-separation.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Operator Training",
+     "assembly": "DWSIM.Extensions.OperatorTraining"
+    }
+   ]
+  },
+  {
    "path": "cases/reaction-systems/ammonia-synthesis-single-pass/ammonia-synthesis-single-pass.dwxmz",
    "preview": "cases/reaction-systems/ammonia-synthesis-single-pass/ammonia-synthesis-single-pass.png"
   },

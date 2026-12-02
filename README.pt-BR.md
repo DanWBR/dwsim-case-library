@@ -40,13 +40,14 @@ O objetivo é simples: encurtar a curva de aprendizado de novos usuários e most
 | Integração energética e utilidades | [`cases/heat-integration-utilities`](cases/heat-integration-utilities) | redes de trocadores, fornos, chillers, vapor |
 | Treinamento de operadores | [`cases/operator-training`](cases/operator-training) | plantas dinâmicas com alarmes, intertravamentos, telas de operador e cenários pontuados para o Simulador de Treinamento de Operadores |
 | Gêmeo digital | [`cases/digital-twin`](cases/digital-twin) | modelos dinâmicos que seguem uma planta por dados ao vivo ou gravados, com resíduos e saúde dos equipamentos |
+| Segurança de processos | [`cases/process-safety`](cases/process-safety) | estudos de HAZOP e APR completos, salvos com seus fluxogramas |
 | Outros processos | [`cases/other`](cases/other) | qualquer coisa que não se encaixe acima |
 
 Cada caso é uma pasta com um `README.md` construído a partir do [modelo de caso](templates/CASE_TEMPLATE.md), mais os arquivos que ele precisar.
 
 ### Casos publicados
 
-A biblioteca tem 92 casos, listados aqui por categoria.
+A biblioteca tem 94 casos, listados aqui por categoria.
 
 | Caso | Categoria | Destaques |
 |---|---|---|
@@ -135,6 +136,8 @@ A biblioteca tem 92 casos, listados aqui por categoria.
 | [Separador gás-líquido: a planta do curso de OTS](cases/operator-training/gas-liquid-separator-ots) | operator-training | malhas de pressão e nível; válvula de alimentação falha aberta em 01:00, H em 02:40, HH em 03:20, trip em 03:25; exercício pontuado, intertravamento e duas telas de operador |
 | [Trem de separação em dois estágios com pacote de cenários](cases/operator-training/two-stage-separation-ots) | operator-training | separadores de 30 bar e 8 bar, controlador de nível lendo um transmissor; sete cenários incl. blow-by de gás, com os tempos de alarme medidos; dois relatórios de exemplo |
 | [Gêmeo digital do resfriador de descarga de compressor com o registro da planta dentro do arquivo](cases/digital-twin/compressor-aftercooler-digital-twin) | digital-twin | duas horas de dados da planta guardadas no arquivo e reproduzidas a 10x; o gêmeo encontra uma perda oculta de 30 % do duty de resfriamento e acompanha um degrau de 20 % na vazão de gás |
+| [HAZOP de um trem de separação em dois estágios](cases/process-safety/hazop-two-stage-separation) | process-safety | estudo IEC 61882 em inglês e português: 3 nós, 57 causas quantificadas no modelo e no tempo, 8 causas classificadas e 8 ações, com o relatório em PDF e Excel |
+| [Análise preliminar de riscos (APR) de um trem de separação em dois estágios](cases/process-safety/pha-two-stage-separation) | process-safety | 28 hipóteses acidentais a partir dos vazamentos e seus efeitos, classificadas pela equipe (moderadas 21 -> 1), com áreas classificadas, locação de prédios, água de incêndio e rotas de fuga |
 | [Fábrica de celulose kraft de eucalipto branqueada](cases/other/bleached-eucalyptus-kraft-mill) | other | cerca de 1460 tsa/d: digestor até kappa 17,8, deslignificação com oxigênio, dois estágios de dióxido de cloro, evaporação de sete efeitos, caldeira de recuperação, caustificação e forno de cal, com cinco reciclos |
 | [Fábrica de clínquer de cimento por via seca](cases/other/dry-process-cement-clinker-plant) | other | 5000 t/d: pré-aquecedor de ciclones de cinco estágios com pré-calcinador, forno rotativo e resfriador de grelha queimando coque de petróleo, com o pó do filtro retornado à farinha |
 | [Refinaria de alumina de bauxita gibbsítica](cases/other/gibbsitic-bauxite-alumina-refinery) | other | cerca de 0,95 Mt/ano de alumina grau metalúrgico a partir de uma bauxita do oeste do Pará: digestão a baixa temperatura a 145 °C, lavagem da lama vermelha, precipitação, calcinação e o circuito de licor |

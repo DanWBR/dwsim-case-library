@@ -47,7 +47,7 @@ Each case is a folder with a `README.md` built from the [case template](template
 
 ### Published cases
 
-The library has 94 cases, listed here by category.
+The library has 95 cases, listed here by category.
 
 | Case | Category | Highlights |
 |---|---|---|
@@ -138,6 +138,7 @@ The library has 94 cases, listed here by category.
 | [Compressor aftercooler digital twin with an embedded plant log](cases/digital-twin/compressor-aftercooler-digital-twin) | digital-twin | two hours of plant data stored inside the file and replayed at 10x; the twin finds a hidden 30 % loss of cooling duty and follows a 20 % gas rate step |
 | [HAZOP and LOPA of a two-stage separation train](cases/process-safety/hazop-two-stage-separation) | process-safety | IEC 61882 study in English and Portuguese: 3 nodes, 57 causes quantified on the model and in time, 8 ranked causes and 8 actions, and the LOPA of the 6 severe causes with its SIL targets, with the reports in PDF and Excel |
 | [Preliminary hazard analysis (PHA) of a two-stage separation train](cases/process-safety/pha-two-stage-separation) | process-safety | 28 accident hypotheses from the leaks and their effects, ranked by the team (moderate 21 -> 1), with hazardous areas, building siting, fire water and escape routes |
+| [Management of change of a two-stage separation train](cases/process-safety/moc-two-stage-separation) | process-safety | PIC-200 from 8 to 9 bar and the PIT-200 H alarm to 11 bar, in English and Portuguese: 2 differences, 20 items reached in the HAZOP, the LOPA and the training, 12 causes run again (the process safety time of PV-200 fails closed falls from 45 to 30 s), with the reports in PDF and Excel |
 | [Bleached eucalyptus kraft mill](cases/other/bleached-eucalyptus-kraft-mill) | other | about 1460 ADt/d: digester to kappa 17.8, oxygen delignification, two chlorine dioxide stages, seven-effect evaporator, recovery boiler, causticizing and lime kiln, with five recycles |
 | [Dry-process cement clinker plant](cases/other/dry-process-cement-clinker-plant) | other | 5000 t/d: five-stage cyclone preheater with precalciner, rotary kiln and grate cooler firing petroleum coke, with the filter dust returned to the kiln feed |
 | [Gibbsitic bauxite alumina refinery](cases/other/gibbsitic-bauxite-alumina-refinery) | other | about 0.95 Mt/y of smelter-grade alumina from a bauxite of western Pará: low-temperature digestion at 145 °C, red mud washing, precipitation, calcination and the liquor loop |

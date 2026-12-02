@@ -47,7 +47,7 @@ Cada caso é uma pasta com um `README.md` construído a partir do [modelo de cas
 
 ### Casos publicados
 
-A biblioteca tem 94 casos, listados aqui por categoria.
+A biblioteca tem 95 casos, listados aqui por categoria.
 
 | Caso | Categoria | Destaques |
 |---|---|---|
@@ -138,6 +138,7 @@ A biblioteca tem 94 casos, listados aqui por categoria.
 | [Gêmeo digital do resfriador de descarga de compressor com o registro da planta dentro do arquivo](cases/digital-twin/compressor-aftercooler-digital-twin) | digital-twin | duas horas de dados da planta guardadas no arquivo e reproduzidas a 10x; o gêmeo encontra uma perda oculta de 30 % do duty de resfriamento e acompanha um degrau de 20 % na vazão de gás |
 | [HAZOP e LOPA de um trem de separação em dois estágios](cases/process-safety/hazop-two-stage-separation) | process-safety | estudo IEC 61882 em inglês e português: 3 nós, 57 causas quantificadas no modelo e no tempo, 8 causas classificadas e 8 ações, e a LOPA das 6 causas graves com os SIL alvo, com os relatórios em PDF e Excel |
 | [Análise preliminar de riscos (APR) de um trem de separação em dois estágios](cases/process-safety/pha-two-stage-separation) | process-safety | 28 hipóteses acidentais a partir dos vazamentos e seus efeitos, classificadas pela equipe (moderadas 21 -> 1), com áreas classificadas, locação de prédios, água de incêndio e rotas de fuga |
+| [Gestão de mudança de um trem de separação em dois estágios](cases/process-safety/moc-two-stage-separation) | process-safety | PIC-200 de 8 para 9 bar e o alarme H do PIT-200 em 11 bar, em inglês e português: 2 diferenças, 20 itens atingidos no HAZOP, na LOPA e no treinamento, 12 causas rodadas de novo (o tempo de segurança do processo da PV-200 falha fechada cai de 45 para 30 s), com os relatórios em PDF e Excel |
 | [Fábrica de celulose kraft de eucalipto branqueada](cases/other/bleached-eucalyptus-kraft-mill) | other | cerca de 1460 tsa/d: digestor até kappa 17,8, deslignificação com oxigênio, dois estágios de dióxido de cloro, evaporação de sete efeitos, caldeira de recuperação, caustificação e forno de cal, com cinco reciclos |
 | [Fábrica de clínquer de cimento por via seca](cases/other/dry-process-cement-clinker-plant) | other | 5000 t/d: pré-aquecedor de ciclones de cinco estágios com pré-calcinador, forno rotativo e resfriador de grelha queimando coque de petróleo, com o pó do filtro retornado à farinha |
 | [Refinaria de alumina de bauxita gibbsítica](cases/other/gibbsitic-bauxite-alumina-refinery) | other | cerca de 0,95 Mt/ano de alumina grau metalúrgico a partir de uma bauxita do oeste do Pará: digestão a baixa temperatura a 145 °C, lavagem da lama vermelha, precipitação, calcinação e o circuito de licor |

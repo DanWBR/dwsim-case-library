@@ -104,6 +104,23 @@ relief device, the object that fails and the valve of the manual isolation.
 
 ![The pins of the stuck LV-100 in the 3D window](images/3d-lv100-stuck.jpg)
 
+## The LOPA of the same causes
+
+The file also holds a layer of protection analysis (**Process Safety > LOPA Study**) in each language, *Unit 100
+LOPA* and *LOPA da Unidade 100*. It takes the six causes of severity 4 and 5 as scenarios, with the initiating
+event frequencies of DWSIM's open-source catalog, and DWSIM checks each safeguard against the dynamic runs of the
+HAZOP before it credits it. The high pressure trips of V-100 and V-200 are credited as SIFs of SIL 2, and the
+team added the factors and the layers below.
+
+| Hazardous event | Scenarios | Mitigated (per year) | Tolerable (per year) | Result |
+|---|---|---|---|---|
+| V-200 overpressure | PV-200 fails closed | 9E-06 | 1E-05 | Within the criterion with the V-200 trip at a PFD of 3E-03 (SIL 2), presence 0.1 and ignition 0.3 |
+| V-200 overpressure by gas blow-by | LV-100 fails open | 1E-03 | 1E-05 | A SIF of SIL 1, with a planned PSV-200 for the blow-by already credited |
+| V-100 loss of containment at the drain | the drain left open | 2E-03 | 1E-06 | A risk reduction of 2000 (SIL 3); because the cause is an operator error, the blind flange and car seal of action 2 come first |
+| V-100 overpressure | the hydrate plug, PV-100 fails closed, PIC-100 fails low | 3E-03 | 1E-06 | Beyond SIL 3: change the design (V-100 can reach 44 bar g against an estimated design of 31.9 bar g) |
+
+![The results of the LOPA](images/lopa-results.png)
+
 ## How to use the case
 
 1. Open `hazop-two-stage-separation.dwxmz` and choose **Process Safety > HAZOP Study**. The study list at the
@@ -114,16 +131,20 @@ relief device, the object that fails and the valve of the manual isolation.
    action), or run a cause again in time.
 4. Export the report to get the Word and PDF report, the worksheets in Excel, the action list and the P&ID with
    the nodes in colour.
+5. Choose **Process Safety > LOPA Study** to see the scenarios, the layers DWSIM credits or refuses and why,
+   the SIL targets and the hints.
 
 The [process safety tutorial](https://dwsim.org/tutorials) builds this study step by step, from the first node
 to the report.
 
 ## Files
 
-- `hazop-two-stage-separation.dwxmz`: the flowsheet with the training plant, its dynamic setup and the two
-  studies.
+- `hazop-two-stage-separation.dwxmz`: the flowsheet with the training plant, its dynamic setup, the two
+  HAZOP studies and the two LOPA studies.
 - `report-en/Unit 100 HAZOP - HAZOP report.pdf`: the report the study exports (60 pages, with the P&ID of the
   nodes, the worksheets, the dynamic scenarios with their trends, the risk matrix and the actions).
 - `report-en/Unit 100 HAZOP - HAZOP worksheets.xlsx`: the study, a sheet per node and the actions.
-- `report-pt/`: the same report and worksheets of the Portuguese study.
+- `report-en/Unit 100 LOPA - LOPA report.pdf` and `report-en/Unit 100 LOPA - LOPA worksheets.xlsx`: the report
+  and the workbook of the LOPA, with the SIFs and the draft of their safety requirements specification.
+- `report-pt/`: the same reports and worksheets of the Portuguese studies.
 - `images/`: the screens shown above.

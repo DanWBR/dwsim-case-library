@@ -1,9 +1,9 @@
-# HAZOP of a two-stage separation train: a complete study with its report
+# HAZOP and LOPA of a two-stage separation train: complete studies with their reports
 
 **Category:** process-safety
 **Status:** community
 **DWSIM version:** 11.0
-**DWSIM edition:** Patreon Edition (Process Safety, HAZOP window; the dynamic consequences run through the Operator Training Simulator)
+**DWSIM edition:** Patreon Edition (Process Safety, HAZOP and LOPA windows; the dynamic consequences run through the Operator Training Simulator)
 **Language:** English + Português
 **Contributor:** Daniel Medeiros
 

@@ -534,6 +534,17 @@
    ]
   },
   {
+   "path": "cases/process-safety/moc-two-stage-separation/moc-two-stage-separation.dwxmz",
+   "preview": "cases/process-safety/moc-two-stage-separation/moc-two-stage-separation.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Operator Training",
+     "assembly": "DWSIM.Extensions.OperatorTraining"
+    }
+   ]
+  },
+  {
    "path": "cases/process-safety/pha-two-stage-separation/pha-two-stage-separation.dwxmz",
    "preview": "cases/process-safety/pha-two-stage-separation/pha-two-stage-separation.png",
    "edition": "patreon",

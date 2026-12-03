@@ -205,4 +205,4 @@ contact is in the flowsheet's title block with the maintainer's agreement.
 - Paraíso, P. R.; Andrade, C. M. G.; Zemp, R. J. (2003). *Destilação da micela I: modelagem e simulação da
   evaporação do hexano.* Ciência e Tecnologia de Alimentos 23(3), 459-467. doi:10.1590/S0101-20612003000300028
 - Paraíso, P. R.; Andrade, C. M. G.; Zemp, R. J. (2005). *Destilação da miscela II: modelagem e simulação do
-  stripping do hexano.* Ciência e Tecnologia de Alimentos 25(1), 37-44.
+  stripping do hexano.* Ciência e Tecnologia de Alimentos 25(1), 37-44. doi:10.1590/S0101-20612005000100007

@@ -68,6 +68,16 @@ other items, the approvals and the pre-startup review are still open.
 
 ![The screening](images/record.png)
 
+**The documents.** The Documents tab lists nine documents to revise. DWSIM lists eight of them: the alarm and
+set point list and the control system configuration (from the two differences), the reports of the HAZOP and
+LOPA studies, the training material, and the procedures that the team's screening answer asks for. The team
+added the start-up procedure of V-200. The alarm list is already revised, and the other eight are pending.
+**Write drafts...** writes the documents that DWSIM can generate from the flowsheet after the change (the PFD,
+the P&ID with the change marked, the lists, the cause and effect matrix, the reports of the studies), and the
+`report-en` folder has the draft of the alarm and set point list, with the row of PIT-200 filled.
+
+![The documents](images/documents.png)
+
 The P&ID of the report marks the changed objects in orange, the PIC-200 loop and the PIT-200 indicator included.
 
 ![The P&ID with the change marked](images/pid-marked.png)
@@ -77,8 +87,8 @@ The P&ID of the report marks the changed objects in orange, the PIC-200 loop and
 1. Open `moc-two-stage-separation.dwxmz` and choose **Process Safety > Management of Change**. The Change list
    at the top has MOC-001 in English and MOC-002 in Portuguese.
 2. Go through the tabs: the change and its plant before (Changes), what changed (Comparison), what it reaches
-   (Impact), the numbers before and after (Before/After), the record (Record), DWSIM's hints (Hints) and the
-   baseline (Baselines).
+   (Impact), the numbers before and after (Requantification), the documents to revise (Documents), the record
+   (Record) and the baseline (Baselines). The **Hints** button shows DWSIM's hints.
 3. Change something else on the flowsheet, such as the HH alarm of PIT-200 or the set of a relief valve, and
    press **Compare**: the comparison, the impact and the record follow.
 4. Answer the impact items, complete the record and close the change: the HAZOP and LOPA studies get a revision,
@@ -92,8 +102,10 @@ The [process safety tutorial](https://dwsim.org/tutorials) explains each step on
 - `moc-two-stage-separation.dwxmz`: the flowsheet after the change, with its dynamic setup, the HAZOP and LOPA
   studies of the [HAZOP and LOPA case](../hazop-two-stage-separation), the baseline and the two changes.
 - `report-en/MOC-001 - MOC report.pdf`: the report of the change (8 pages: the change, what changed with the
-  flowsheet and the P&ID marked, the impact, the numbers before and after, the screening, the actions, the
+  flowsheet and the P&ID marked, the impact, the numbers before and after, the documents, the screening, the actions, the
   approvals and the pre-startup review).
 - `report-en/MOC-001 - MOC workbook.xlsx`: the same tables, a sheet each.
-- `report-pt/`: the report and the workbook of MOC-002, in Portuguese.
+- `report-en/MOC-001 - Alarm and set point list.xlsx`: the draft of the alarm and set point list that DWSIM
+  wrote for the change.
+- `report-pt/`: the report, the workbook and the alarm list draft of MOC-002, in Portuguese.
 - `images/`: the screens shown above.

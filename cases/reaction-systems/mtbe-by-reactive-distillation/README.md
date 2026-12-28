@@ -9,7 +9,7 @@
 
 ## Summary
 
-Methanol reacts with the isobutene of a C4 stream to methyl tert-butyl ether (MTBE) in a reactive distillation column. The column is Example 11.9 of Seader and Henley, and the case adds the plant around it: the feed preparation, a water wash that takes the methanol out of the unreacted butenes, a column that recovers this methanol, and the recycles of methanol and water. The reactive column converts 95.1 % of the isobutene, against 95.6 % in the book, and the plant makes 61.2 t/h of product with 96.4 wt % of MTBE.
+Methanol reacts with the isobutene of a C4 stream to methyl tert-butyl ether (MTBE) in a reactive distillation column. The column is Example 11.9 of Seader and Henley, and the case adds the plant around it: the feed preparation, a water wash that takes the methanol out of the unreacted butenes, a column that recovers this methanol, and the recycles of methanol and water. The reactive column converts 97.4 % of the isobutene, against 95.6 % in the book, and the plant makes 61.6 t/h of product with 98.0 wt % of MTBE.
 
 ![The flowsheet](mtbe-by-reactive-distillation.png)
 
@@ -21,10 +21,10 @@ Methanol reacts with the isobutene of a C4 stream to methyl tert-butyl ether (MT
 
 **Reaction and separation.**
 - C-101 has 17 stages, with a total condenser and a reboiler. The catalyst is on stages 4 to 11, the methanol enters on stage 10 and the butenes enter on stage 11.
-- MTBE leaves at the bottom, and E-103 cools it to 40 °C. The unreacted butenes leave at the top with 7.5 mol % of methanol.
+- MTBE leaves at the bottom, and E-103 cools it to 40 °C. The unreacted butenes leave at the top with 6.3 mol % of methanol.
 
 **Water wash.**
-- E-104 cools the distillate to 40 °C, and T-101, a liquid-liquid extractor of 8 stages, washes it with 280 mol/s of water. The raffinate keeps 0.005 mol/s of the 28.8 mol/s of methanol.
+- E-104 cools the distillate to 40 °C, and T-101, a liquid-liquid extractor of 8 stages, washes it with 280 mol/s of water. The raffinate keeps 0.005 mol/s of the 23.7 mol/s of methanol.
 
 **Methanol recovery.**
 - V-101 takes the extract to 1.5 bar, and C-102 separates the methanol from the water at 1.1 bar. The distillate (98.6 mol % methanol) goes back to M-101 through R-101.
@@ -36,7 +36,7 @@ Methanol reacts with the isobutene of a C4 stream to methyl tert-butyl ether (MT
 | Item | Value | Unit | Notes |
 |---|---|---|---|
 | C4 feed | 195.44 isobutene, 353.56 1-butene | mol/s | Seader and Henley |
-| Methanol to C-101 | 215.5 | mol/s | Seader and Henley; 186.7 mol/s of it is makeup |
+| Methanol to C-101 | 215.5 | mol/s | Seader and Henley; 191.8 mol/s of it is makeup |
 | C-101 | 17 stages, 11 bar, reflux ratio 7, bottoms 197 mol/s | | Seader and Henley |
 | Catalyst | 8000 equivalents of acid groups on each of the stages 4 to 11 | | the RADFRAC input of the book |
 | T-101 | 8 stages, 10 bar, 40 °C, 280 mol/s of water | | |
@@ -56,13 +56,12 @@ with the activation energies in J/mol and x in mole fractions. The book takes it
   - Methanol, butenes and MTBE: the parameters of the book.
   - Water with 1-butene and with isobutene: the ones that DWSIM ships, from Prausnitz et al. (1980).
   - Methanol and water: DWSIM's own list. MTBE and water: estimated by DWSIM.
-- **1-Butene:** DWSIM's database doesn't have the UNIQUAC R and Q of 1-butene, so the case gives them (R = 2.92 and Q = 2.56, from ChemSep). They are saved with the file.
+- **1-Butene:** the case uses the 1-butene of the CoolProp database, with the vapor pressure fitted to CoolProp 7.2.0 and the UNIQUAC R and Q of ChemSep (2.92 and 2.56). In DWSIM 11.0 and earlier, the vapor pressure of this compound is 7 % too low at 350 K and its R and Q are missing. The file has the corrected values.
 - **Water dissolved in the butenes:** at 80 °C, UNIQUAC gives 1.1 mol % of water in 1-butene, and Vasil'eva et al. measured 0.84 mol %. At 20 °C, UNIQUAC gives 0.53 mol % and the measured value is about 0.01 mol %. So the water that leaves with the C4 raffinate (0.7 mol %), and with it the makeup water, is overestimated.
 
 ## Tuning and convergence notes
 
 - **Two steady states:** C-101 has two solutions with the methanol on stage 10, one with a high and one with a very low conversion. The file keeps the last solution of the column, and the option **Start from the last solution** holds it on the high conversion. If a change takes the column to the low conversion, turn the option off, solve again and then turn it back on.
-- **The 1-butene and isobutene pair:** both have the same parameters with the other compounds, and the pair is ideal, with its two parameters equal to zero. If you add the UNIFAC groups of 1-butene, DWSIM estimates this pair, and the dew point of the C4 feed falls by 8 K. The column then goes to the low conversion.
 - **Wash water:** the first estimate of the recycled water has a trace of methanol. With pure water, T-101 needed many attempts to converge.
 - **C-102:** its bottoms are specified by composition. If you fix the bottoms flow instead, the amount of water that circulates with the methanol isn't determined. The Naphtali-Sandholm solver takes the composition.
 - **Time:** the whole plant solves in about 20 s.
@@ -71,22 +70,22 @@ with the activation energies in J/mol and x in mole fractions. The book takes it
 
 | Quantity (C-101) | DWSIM | Reference | Reference source | Rel. error |
 |---|---|---|---|---|
-| Isobutene conversion, % | 95.1 | 95.6 | Seader and Henley, Example 11.9 (RADFRAC) | -0.5 % |
-| MTBE in the bottoms, mol/s | 185.81 | 186.74 | Seader and Henley, Example 11.9 (RADFRAC) | -0.5 % |
-| Condenser duty, MW | 52.4 | 53.2 | Seader and Henley, Example 11.9 (RADFRAC) | -1.5 % |
-| Reboiler duty, MW | 40.2 | 40.4 | Seader and Henley, Example 11.9 (RADFRAC) | -0.6 % |
-| Condenser temperature, K | 351.1 | 347 | Seader and Henley, Example 11.9 (RADFRAC) | +1.2 % |
-| Reboiler temperature, K | 418.5 | 420 | Seader and Henley, Example 11.9 (RADFRAC) | -0.4 % |
+| Isobutene conversion, % | 97.4 | 95.6 | Seader and Henley, Example 11.9 (RADFRAC) | +1.9 % |
+| MTBE in the bottoms, mol/s | 190.41 | 186.74 | Seader and Henley, Example 11.9 (RADFRAC) | +2.0 % |
+| Condenser duty, MW | 51.9 | 53.2 | Seader and Henley, Example 11.9 (RADFRAC) | -2.5 % |
+| Reboiler duty, MW | 39.5 | 40.4 | Seader and Henley, Example 11.9 (RADFRAC) | -2.3 % |
+| Condenser temperature, K | 348.3 | 347 | Seader and Henley, Example 11.9 (RADFRAC) | +0.4 % |
+| Reboiler temperature, K | 420.1 | 420 | Seader and Henley, Example 11.9 (RADFRAC) | 0.0 % |
 
 The book calculates the vapor with Redlich-Kwong, and its vapor pressures come from another database. The wash and the methanol recovery aren't in the book, so they don't have a reference here.
 
 | Plant | Value | Unit |
 |---|---|---|
-| MTBE product | 61.2 | t/h |
-| MTBE in the product | 96.4 | wt % |
-| Makeup methanol | 21.5 | t/h |
-| C4 raffinate | 71.4 | t/h |
-| Heat to C-101, C-102, E-101 and E-102 | 59.9 | MW |
+| MTBE product | 61.6 | t/h |
+| MTBE in the product | 98.0 | wt % |
+| Makeup methanol | 22.1 | t/h |
+| C4 raffinate | 71.5 | t/h |
+| Heat to C-101, C-102, E-101 and E-102 | 58.3 | MW |
 
 The mass balance of the plant closes within 0.01 %.
 

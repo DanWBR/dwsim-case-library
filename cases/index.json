@@ -595,6 +595,17 @@
    "preview": "cases/reaction-systems/methanol-synthesis-syngas/methanol-synthesis-syngas.png"
   },
   {
+   "path": "cases/reaction-systems/mtbe-by-reactive-distillation/mtbe-by-reactive-distillation.dwxmz",
+   "preview": "cases/reaction-systems/mtbe-by-reactive-distillation/mtbe-by-reactive-distillation.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Reactive Distillation Column",
+     "assembly": "DWSIM.UnitOperations.ReactiveDistillation"
+    }
+   ]
+  },
+  {
    "path": "cases/reaction-systems/paracetamol-acetylation-evaporative-crystallization/paracetamol-acetylation-evaporative-crystallization.dwxmz",
    "preview": "cases/reaction-systems/paracetamol-acetylation-evaporative-crystallization/paracetamol-acetylation-evaporative-crystallization.png"
   },

@@ -232,6 +232,30 @@
       ]
     },
     {
+      "assembly": "DWSIM.UnitOperations.ReactiveDistillation",
+      "name": "Reactive Distillation Column",
+      "types": [
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcCondenserType",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcConfiguration",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcDrawPhase",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcEndSpec",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcEndSpecType",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcFeedLocation",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcReactiveZone",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcReboilerType",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcResults",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcSideDraw",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcSideResult",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcStageKind",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcStageResult",
+        "DWSIM.UnitOperations.ReactiveDistillation.RdcWarmStart",
+        "DWSIM.UnitOperations.ReactiveDistillation.ReactiveDistillationUnitOperation",
+        "DWSIM.UnitOperations.ReactiveDistillation.ReactiveDistillationUnitOperation\u002BResultLine",
+        "DWSIM.UnitOperations.ReactiveDistillation.Solver.RdcFeedData",
+        "DWSIM.UnitOperations.ReactiveDistillation.Solver.RdcSolver"
+      ]
+    },
+    {
       "assembly": "DWSIM.UnitOperations.ElectrolyteOps",
       "name": "Electrolyte unit operations",
       "types": [

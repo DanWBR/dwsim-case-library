@@ -2,7 +2,7 @@
 
 **Category:** reaction-systems
 **Status:** community
-**DWSIM version:** 11.1+
+**DWSIM version:** 11.2+
 **DWSIM edition:** Patreon Edition: the Reactive Distillation Column
 **Language:** English
 **Contributor:** Daniel Medeiros

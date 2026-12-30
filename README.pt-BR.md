@@ -47,7 +47,7 @@ Cada caso é uma pasta com um `README.md` construído a partir do [modelo de cas
 
 ### Casos publicados
 
-A biblioteca tem 96 casos, listados aqui por categoria.
+A biblioteca tem 97 casos, listados aqui por categoria.
 
 | Caso | Categoria | Destaques |
 |---|---|---|
@@ -109,6 +109,7 @@ A biblioteca tem 96 casos, listados aqui por categoria.
 | [Ácido cítrico por fermentação de glicose](cases/bioprocesses/citric-acid-fermentation-evaporative-crystallization) | bioprocesses | Biorreator aeróbio, centrífuga, desgaseificação, Cristalizador evaporativo do ácido anidro a 60 °C com par NRTL ajustado a solubilidades tabeladas, filtro, secador a vácuo e reciclo do licor-mãe: 864 kg/h, 0,58 kg por kg de glicose |
 | [Usina de etanol de milho por moagem a seco](cases/bioprocesses/corn-ethanol-dry-grind-plant) | bioprocesses | 143 t/h de milho (1,2 Mt/ano): liquefação do amido, SSF, destilação e peneira molecular, separação da fibra, decanter, evaporação, óleo de milho e secadores do DDG de alta proteína e do produto de fibra |
 | [Tratamento de efluentes de laticínio](cases/bioprocesses/dairy-wastewater-treatment-plant) | bioprocesses | 900 m3/d: equalização, neutralização com NaOH, FeCl3, flotação por ar dissolvido e lodos ativados ASM2d com pré-desnitrificação |
+| [Planta integrada de biogás e biometano](cases/bioprocesses/integrated-biogas-biomethane-upgrading-plant) | bioprocesses | dejeto suíno: digestor ADM1, dessulfurização com oxigênio, gasômetro, cogeração e upgrader PSA a 94 % de CH4 em 6 bar |
 | [Tratamento de efluentes de fábrica de celulose kraft](cases/bioprocesses/kraft-mill-effluent-treatment-plant) | bioprocesses | fábrica de eucalipto branqueado de 1500 tsa/d: decantador primário e lodos ativados de baixa carga, contra os BAT-AELs do PP BREF |
 | [Planta MBBR com desamonificação da água de rejeito](cases/bioprocesses/mbbr-plant-with-sidestream-deammonification) | bioprocesses | MBBR de quatro estágios com biofilmes unidimensionais e reator de nitritação parcial/anammox na água de rejeito: 11,5 mg N/L de nitrogênio total no efluente, contra 22,9 sem ele |
 | [Planta de biorreator a membrana](cases/bioprocesses/membrane-bioreactor-plant) | bioprocesses | dois tanques anóxicos, dois aerados e um tanque de membranas: 45615 m2 de membrana, idade do lodo de 23,4 d, 10187 mg/L de SSLM no tanque de membranas e 0,57 kWh/m3 |

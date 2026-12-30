@@ -27,5 +27,6 @@ Anaerobic digestion (ADM1), fermentation, biogas upgrading, algae, and wastewate
 | [BSM2 with phosphorus removal and iron dosing, 20648 m3/d: ASM2d A2O with the pH of every tank, 350 kg Fe/d of ferric chloride, and the digester with struvite and calcium phosphates, with the P and Fe balances closed](bsm2-phosphorus-and-iron-dosing) | community | 11.0 | Daniel Wagner Oliveira de Medeiros |
 | [Citric acid by fermentation of glucose, with evaporative crystallization](citric-acid-fermentation-evaporative-crystallization) | community | 10.3.0+ | Daniel Medeiros |
 | [Sugarcane mill with an annexed distillery: 500 t/h of cane, the juice split between the sugar factory and the must with the final molasses, Alcoholic Fermenter and columns A and B: 19.4 t/h of hydrated ethanol at 93.2 % m/m with a fusel oil draw](sugarcane-mill-annexed-distillery) | community | 10.3.0 | Daniel Wagner Oliveira de Medeiros |
+| [Integrated biogas and biomethane upgrading plant: pig slurry digested with ADM1, oxygen desulfurization, gas holder, CHP engine and a PSA upgrader to biomethane at 6 bar](integrated-biogas-biomethane-upgrading-plant) | community | 11.2+ | Roberto A. Gonzalez-Castellanos |
 
 Add a case with the [case template](../../templates/CASE_TEMPLATE.md). See [CONTRIBUTING.md](../../CONTRIBUTING.md). Verified cases are listed first.

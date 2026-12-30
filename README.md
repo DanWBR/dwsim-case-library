@@ -47,7 +47,7 @@ Each case is a folder with a `README.md` built from the [case template](template
 
 ### Published cases
 
-The library has 96 cases, listed here by category.
+The library has 97 cases, listed here by category.
 
 | Case | Category | Highlights |
 |---|---|---|
@@ -109,6 +109,7 @@ The library has 96 cases, listed here by category.
 | [Citric acid by fermentation of glucose](cases/bioprocesses/citric-acid-fermentation-evaporative-crystallization) | bioprocesses | aerobic Bio Reactor, centrifuge, degassing, evaporative Crystallizer of the anhydrous acid at 60 °C with an NRTL pair fitted to tabulated solubilities, filter, vacuum dryer and recycle of the mother liquor: 864 kg/h, 0.58 kg per kg of glucose |
 | [Corn-only dry-grind ethanol plant](cases/bioprocesses/corn-ethanol-dry-grind-plant) | bioprocesses | 143 t/h of corn (1.2 Mt/yr): starch liquefaction, SSF, distillation and molecular sieve, fibre separation, decanter, evaporation, corn oil, high-protein DDG and fibre product dryers |
 | [Dairy wastewater treatment plant](cases/bioprocesses/dairy-wastewater-treatment-plant) | bioprocesses | 900 m3/d: equalization, NaOH neutralization, FeCl3, DAF and ASM2d activated sludge with pre-denitrification |
+| [Integrated biogas and biomethane upgrading plant](cases/bioprocesses/integrated-biogas-biomethane-upgrading-plant) | bioprocesses | pig slurry: ADM1 digester, oxygen desulfurization, gas holder, CHP and a PSA upgrader to 94 % CH4 at 6 bar |
 | [Kraft mill effluent treatment plant](cases/bioprocesses/kraft-mill-effluent-treatment-plant) | bioprocesses | 1500 ADt/d bleached eucalyptus mill: primary clarifier and low-loaded activated sludge, against the PP BREF BAT-AELs |
 | [MBBR plant with sidestream deammonification](cases/bioprocesses/mbbr-plant-with-sidestream-deammonification) | bioprocesses | four-stage MBBR with one-dimensional biofilms and a partial nitritation/anammox reactor on the reject water: 11.5 mg N/L of total nitrogen in the effluent, against 22.9 without it |
 | [Membrane bioreactor plant](cases/bioprocesses/membrane-bioreactor-plant) | bioprocesses | two anoxic, two aerated and a membrane tank: 45615 m2 of membrane, sludge age of 23.4 d, 10187 mg/L of MLSS in the membrane tank and 0.57 kWh/m3 |

@@ -132,6 +132,21 @@
    ]
   },
   {
+   "path": "cases/bioprocesses/integrated-biogas-biomethane-upgrading-plant/integrated-biogas-biomethane-upgrading-plant.dwxmz",
+   "preview": "cases/bioprocesses/integrated-biogas-biomethane-upgrading-plant/integrated-biogas-biomethane-upgrading-plant.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Wastewater unit operations",
+     "assembly": "DWSIM.UnitOperations.Wastewater"
+    },
+    {
+     "name": "Electrolyte property packages",
+     "assembly": "DWSIM.Extensions.PropertyPackages.Electrolytes"
+    }
+   ]
+  },
+  {
    "path": "cases/bioprocesses/kraft-mill-effluent-treatment-plant/kraft-mill-effluent-treatment-plant.dwxmz",
    "preview": "cases/bioprocesses/kraft-mill-effluent-treatment-plant/kraft-mill-effluent-treatment-plant.png",
    "edition": "patreon",
@@ -202,6 +217,10 @@
    "preview": "cases/bioprocesses/sugarcane-mill-annexed-distillery/sugarcane-mill-annexed-distillery.png",
    "edition": "patreon",
    "requires": [
+    {
+     "name": "Alcoholic Fermenter",
+     "assembly": "DWSIM.UnitOperations.AlcoholicFermenter"
+    },
     {
      "name": "Sugar Solutions property package",
      "assembly": "DWSIM.Extensions.PropertyPackages.Sugar"
@@ -692,11 +711,25 @@
   },
   {
    "path": "cases/separation-processes/freeze-drying-mannitol-solution-vials/freeze-drying-mannitol-solution-vials.dwxmz",
-   "preview": "cases/separation-processes/freeze-drying-mannitol-solution-vials/freeze-drying-mannitol-solution-vials.png"
+   "preview": "cases/separation-processes/freeze-drying-mannitol-solution-vials/freeze-drying-mannitol-solution-vials.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Lyophilizer",
+     "assembly": "DWSIM.UnitOperations.Lyophilizer"
+    }
+   ]
   },
   {
    "path": "cases/separation-processes/freeze-drying-sucrose-solution-vials/freeze-drying-sucrose-solution-vials.dwxmz",
-   "preview": "cases/separation-processes/freeze-drying-sucrose-solution-vials/freeze-drying-sucrose-solution-vials.png"
+   "preview": "cases/separation-processes/freeze-drying-sucrose-solution-vials/freeze-drying-sucrose-solution-vials.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Lyophilizer",
+     "assembly": "DWSIM.UnitOperations.Lyophilizer"
+    }
+   ]
   },
   {
    "path": "cases/separation-processes/hydrated-ethanol-distillation-live-steam/hydrated-ethanol-distillation-live-steam.dwxmz",
@@ -708,7 +741,14 @@
   },
   {
    "path": "cases/separation-processes/ibuprofen-cake-vacuum-contact-drying/ibuprofen-cake-vacuum-contact-drying.dwxmz",
-   "preview": "cases/separation-processes/ibuprofen-cake-vacuum-contact-drying/ibuprofen-cake-vacuum-contact-drying.png"
+   "preview": "cases/separation-processes/ibuprofen-cake-vacuum-contact-drying/ibuprofen-cake-vacuum-contact-drying.png",
+   "edition": "patreon",
+   "requires": [
+    {
+     "name": "Contact Dryer",
+     "assembly": "DWSIM.UnitOperations.ContactDryer"
+    }
+   ]
   },
   {
    "path": "cases/separation-processes/ibuprofen-cooling-crystallization-with-recycle/ibuprofen-cooling-crystallization-with-recycle.dwxmz",
